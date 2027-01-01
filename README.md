@@ -64,5 +64,119 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-StarVeil AI — Comic, Manga & Webtoon Studio is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://starveilai.com/
+StarVeil AI provides an AI-powered Comic Director platform that enables creators to generate, storyboard, and layout original webtoons and comics. Users can read existing webtoons, leverage AI tools to create characters, dialogues, and artwork, and publish their stories online. The service offers a skill for agents to integrate comic generation into workflows, supporting both creative and technical use cases.
+
+**Areas:** Comic · Webtoon · AI storyboard · Creator tools · Pricing · Cloud · Open-source skills
+
+## StarVeil AI — Comic, Manga & Webtoon Studio on APIs.io
+
+Everything profiled for StarVeil AI — Comic, Manga & Webtoon Studio is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/starveilai-com/](https://apis.io/providers/starveilai-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [StarVeil AI — Comic, Manga & Webtoon Studio API](https://apis.io/apis/starveilai-com/starveilai-com-api/) — StarVeil AI — Comic, Manga & Webtoon Studio API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-31); not the…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [StarVeil AI — Comic, Manga & Webtoon Studio API Rules](https://apis.io/rules/starveilai-com/starveilai-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [StarVeil AI — Comic, Manga & Webtoon Studio Authentication](https://apis.io/security/starveilai-com/starveilai-com-authentication/)
+- [StarVeil AI — Comic, Manga & Webtoon Studio Domain Security](https://apis.io/security/starveilai-com/starveilai-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [StarVeil AI — Comic, Manga & Webtoon Studio Plans Pricing](https://apis.io/plans/starveilai-com/starveilai-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://starveilai.com/)
+- [Getting started](https://starveilai.com/agents)
+- [Pricing](https://starveilai.com/pricing)
+- [Blog](https://starveilai.com/blog)
+- [Trust centre](https://starveilai.com/trust)
+- [Terms of service](https://starveilai.com/terms)
+- [Privacy policy](https://starveilai.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 47.7** — developing · rubric 0.46.3 · scored 2026-12-31
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 45.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 34.9 |
+| Access clarity | 54.9 |
+
+**Agent readiness 21.4** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | documented (partial credit) |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 25.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/starveilai-com/](https://apis.io/providers/starveilai-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for StarVeil AI — Comic, Manga & Webtoon Studio: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/starveilai-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
